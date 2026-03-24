@@ -1,0 +1,35 @@
+﻿
+@{
+    ViewBag.Title = "UpdateReportLostItem";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+
+<div><h2>Update Form</h2></div>
+<form method="post" action="/Admin/UpdateReportLostItem">
+    <label>IsFound</label>
+    <select>
+        <option @(Model.IsFound == "False" ? "selected" : "")>
+            NotFound
+        </option>
+        <option @(Model.IsFound == "True" ? "selected" : "")>
+            Found
+        </option>
+    </select><br /><br />
+
+    <label>Status</label>
+    <select name="Status" class="form-select">
+        <option @(Model.Status == "Pending" ? "selected" : "")>
+            Pending
+        </option>
+        <option @(Model.Status == "With_Admin" ? "selected" : "")>With Admin</option>
+
+        <option @(Model.Status == "Lost" ? "selected" : "")>
+            Lost
+        </option>
+        <option @(Model.Status == "Resolve" ? "selected" : "")>
+            Resolve
+        </option>
+    </select><br />
+    <input type="submit" value="Upadte" />
+
+</form>

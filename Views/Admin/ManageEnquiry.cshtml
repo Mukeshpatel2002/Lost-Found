@@ -1,0 +1,51 @@
+﻿
+@{
+    ViewBag.Title = "ManageEnquiry";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+@using Lost_Find.Models
+@Model List<Enquiry>
+
+    <h2 class="bg-warning text-light">Manage Enquiry</h2>
+
+
+
+    <table class="table table-bordered table-hover table-warning">
+        <thead>
+            <tr>
+                <th>Sno</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>MobileNo</th>
+                <th>Subject</th>
+                <th>Message</th>
+                <th>EnquiryDate</th>
+            </tr>
+        </thead>
+
+
+
+        @{
+
+            int sno = 1;
+            foreach (Enquiry em in Model)
+            {
+                <tr>
+                    <td>@sno</td>
+                    <td>@em.Name</td>
+                    <td>@em.Email</td>
+                    <td>@em.MobileNo</td>
+                    <td>@em.Subject</td>
+                    <td>@em.Message</td>
+                    <td>@em.EnquiryDate</td>
+                    <td>
+                        <a href="/Admin/DeleteEnquiry?id=@em.EnqId">Delete</a>
+                    </td>
+                </tr>
+
+
+
+            }
+        }
+    </table>
+

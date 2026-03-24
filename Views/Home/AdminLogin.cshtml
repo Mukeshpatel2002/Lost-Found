@@ -1,0 +1,16 @@
+﻿
+@{
+    ViewBag.Title = "AdminLogin";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+
+<div class="bg-primary text-center text-light"><h2>Admin Login</h2></div>
+<div>
+    <form method="post" action="/Home/AdminLogin">
+        <input type="Email" name="Email" placeholder="Enter Admin Email : "/>
+        <input type="password"name="Password" placeholder="Enetr Admin password : "/>
+        <input type="submit" value="Login" />
+    </form>
+    <h5>are you not admin ? <a href="/Home/Home">User_Home</a></h5>
+</div>
+

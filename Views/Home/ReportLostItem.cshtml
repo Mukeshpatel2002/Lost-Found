@@ -1,0 +1,88 @@
+﻿
+@{
+    ViewBag.Title = "ReportLostItem";
+    Layout = "~/Views/Shared/UserLayout.cshtml";
+}
+
+<div class="container py-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-7">
+
+            <div class="card shadow" style="border-radius:12px;">
+
+                <div class="card-header text-center" style="background:#dc3545;color:white;border-radius:12px 12px 0 0;">
+                    <h4 style="margin:0;">Report Lost Item</h4>
+                </div>
+
+                <div class="card-body" style="padding:30px;">
+
+                    <form method="post" action="/Home/ReportLostItem">
+
+                        <div class="mb-3">
+                            <label class="form-label">ItemName</label>
+                            <input name="ItemName" type="text" class="form-control" placeholder="Enter item name" style="padding:10px;">
+                        </div>
+
+
+
+                        <div class="mb-3">
+                            <label class="form-label">ReportDate</label>
+                            <input name="ReportDate" type="date" class="form-control" style="padding:10px;">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Location</label>
+                            <input name="Location" type="text" class="form-control" placeholder="Where did you lose it?" style="padding:10px;">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Description</label>
+                            <textarea name="Description" class="form-control" rows="4" placeholder="Describe the item..." style="padding:10px;"></textarea>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">IsFound</label>
+                            <input name="IsFound" type="text" class="form-control" placeholder="Enter yes or no" style="padding:10px;">
+                        </div>
+
+                        <hr>
+
+                        <h5 style="margin-bottom:15px;">Contact Information</h5>
+
+                        <div class="mb-3">
+                            <label class="form-label">Name</label>
+                            <input name="Name" type="text" class="form-control" placeholder="Enter your name" style="padding:10px;">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Status</label>
+                            <input name="Status" type="text" class="form-control" placeholder="your status" style="padding:10px;">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">MobileNo</label>
+                            <input name="MobileNo" type="tel" class="form-control" placeholder="Enter phone number" style="padding:10px;">
+                        </div>
+
+                        <div class="text-center mt-4">
+                            <button type="submit" class="btn btn-danger px-4" style="padding:10px 30px;">
+                                Submit Report
+                            </button>
+                        </div>
+
+                    </form>
+                    @ViewBag.Result;
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+

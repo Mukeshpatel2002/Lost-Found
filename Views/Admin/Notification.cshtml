@@ -1,0 +1,20 @@
+﻿
+@{
+    ViewBag.Title = "Notification";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-sm-3"></div>
+        <div class="col-sm-6">
+            <h1 class="bg-warning text-center p-3 text-light">Add Notification</h1><hr/>
+            <form method="post" action="/Admin/Notification">
+                <textarea class="form-control" name="Message"></textarea> <br/>
+                <input type="submit" value="Notification"class="btn btn-outline-success">
+            </form>
+        </div>
+        <div class="col-sm-3"></div>
+    </div>
+</div>
+

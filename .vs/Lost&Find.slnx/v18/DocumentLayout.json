@@ -1,0 +1,459 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\dot_net\\Lost\u0026Find\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\admin\\updatereportlostitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:views\\admin\\updatereportlostitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\admin\\managereportlostitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:views\\admin\\managereportlostitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\shared\\adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:views\\shared\\adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\shared\\adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|solutionrelative:views\\shared\\adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\admin\\notification.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:views\\admin\\notification.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\home\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:views\\home\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\home\\adminlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:views\\home\\adminlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|d:\\dot_net\\lost\u0026find\\models\\mailer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:models\\mailer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\models\\notificationmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:models\\notificationmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\home\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|solutionrelative:views\\home\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\admin\\manageenquiry.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:views\\admin\\manageenquiry.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|D:\\dot_net\\Lost\u0026Find\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|D:\\dot_net\\Lost\u0026Find\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|solutionrelative:app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\shared\\userlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:views\\shared\\userlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\shared\\userlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|solutionrelative:views\\shared\\userlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\home\\enquiry.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:views\\home\\enquiry.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\home\\enquiry.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|solutionrelative:views\\home\\enquiry.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\admin\\dashbord.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:views\\admin\\dashbord.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\home\\lostitemgallery.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:views\\home\\lostitemgallery.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\home\\lostitemgallery.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|solutionrelative:views\\home\\lostitemgallery.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\home\\reportlostitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost_Find.csproj|solutionrelative:views\\home\\reportlostitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\home\\reportlostitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|solutionrelative:views\\home\\reportlostitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|D:\\dot_net\\Lost\u0026Find\\views\\home\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CC9D2EE-57EC-420C-AEB2-8A3DC511A793}|Lost\u0026Find.csproj|solutionrelative:views\\home\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Mailer.cs",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Models\\Mailer.cs",
+              "RelativeDocumentMoniker": "Models\\Mailer.cs",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Models\\Mailer.cs",
+              "RelativeToolTip": "Models\\Mailer.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwBIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T08:30:53.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminLayout.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Shared\\AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\AdminLayout.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Shared\\AdminLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\AdminLayout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-14T14:34:26.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManageReportLostItem.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Admin\\ManageReportLostItem.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ManageReportLostItem.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Admin\\ManageReportLostItem.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ManageReportLostItem.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T09:06:50.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminLogin.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\AdminLogin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\AdminLogin.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\AdminLogin.cshtml",
+              "RelativeToolTip": "Views\\Home\\AdminLogin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T05:06:44.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdateReportLostItem.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Admin\\UpdateReportLostItem.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\UpdateReportLostItem.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Admin\\UpdateReportLostItem.cshtml",
+              "RelativeToolTip": "Views\\Admin\\UpdateReportLostItem.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T10:35:36.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Home.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\Home.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Home.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\Home.cshtml",
+              "RelativeToolTip": "Views\\Home\\Home.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAADwAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T04:40:03.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Notification.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Admin\\Notification.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Notification.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Admin\\Notification.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Notification.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-14T11:09:37.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NotificationMaster.cs",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Models\\NotificationMaster.cs",
+              "RelativeDocumentMoniker": "Models\\NotificationMaster.cs",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Models\\NotificationMaster.cs",
+              "RelativeToolTip": "Models\\NotificationMaster.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T06:13:27.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Dashbord.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Admin\\Dashbord.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Dashbord.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Admin\\Dashbord.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Dashbord.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-14T18:18:45.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ManageEnquiry.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Admin\\ManageEnquiry.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ManageEnquiry.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Admin\\ManageEnquiry.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ManageEnquiry.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-14T18:18:03.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Enquiry.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\Enquiry.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Enquiry.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\Enquiry.cshtml",
+              "RelativeToolTip": "Views\\Home\\Enquiry.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-14T14:34:26.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LostItemGallery.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\LostItemGallery.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\LostItemGallery.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\LostItemGallery.cshtml",
+              "RelativeToolTip": "Views\\Home\\LostItemGallery.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-14T14:34:26.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ReportLostItem.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\ReportLostItem.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\ReportLostItem.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\ReportLostItem.cshtml",
+              "RelativeToolTip": "Views\\Home\\ReportLostItem.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAC4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-14T14:34:27.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserLayout.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Shared\\UserLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\UserLayout.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Shared\\UserLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\UserLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-14T14:34:27.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:34:27.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Models\\Model1.edmx",
+              "RelativeDocumentMoniker": "Models\\Model1.edmx",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Models\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "Models\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-03-14T14:34:01.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:21:48.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T06:37:15.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminLayout.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Shared\\AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\AdminLayout.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Shared\\AdminLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\AdminLayout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-14T05:00:38.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAFQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T04:59:00.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Enquiry.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\Enquiry.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Enquiry.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\Enquiry.cshtml",
+              "RelativeToolTip": "Views\\Home\\Enquiry.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T15:11:50.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LostItemGallery.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\LostItemGallery.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\LostItemGallery.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\LostItemGallery.cshtml",
+              "RelativeToolTip": "Views\\Home\\LostItemGallery.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T15:11:21.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ReportLostItem.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\ReportLostItem.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\ReportLostItem.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\ReportLostItem.cshtml",
+              "RelativeToolTip": "Views\\Home\\ReportLostItem.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T15:10:59.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AboutUs.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\AboutUs.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\AboutUs.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\AboutUs.cshtml",
+              "RelativeToolTip": "Views\\Home\\AboutUs.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T15:10:32.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Home.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\Home.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Home.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Home\\Home.cshtml",
+              "RelativeToolTip": "Views\\Home\\Home.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAADwAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T15:10:00.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserLayout.cshtml",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Views\\Shared\\UserLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\UserLayout.cshtml",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Views\\Shared\\UserLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\UserLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T18:21:11.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\dot_net\\Lost\u0026Find\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\dot_net\\Lost\u0026Find\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T18:19:10.767Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+﻿
+@{
+    ViewBag.Title = "Enquiry";
+    Layout = "~/Views/Shared/UserLayout.cshtml";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white text-center">
+                    <h4>Enquiry Form</h4>
+                </div>
+
+                <div class="card-body">
+
+                    <form method="post" action="/Home/Enquiry">
+
+                        <div class="mb-3">
+                            <label class="form-label">Name</label>
+                            <input  type="text" class="form-control" placeholder="Enter your name" name="Name">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">EnquiryDate</label>
+                            <input type="date" class="form-control" placeholder="Select enquiry date " name="EnquiryDate">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" placeholder="Enter your email" name="Email">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">MobileNo</label>
+                            <input type="tel" class="form-control" placeholder="Enter phone number" name="MobileNo">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Subject</label>
+                            <input type="text" class="form-control" placeholder="Subject" name="Subject">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-control" rows="4" placeholder="Write your message" name="Message"></textarea>
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary">
+                                Submit Enquiry
+                            </button>
+                        </div>
+                    </form>
+                    @ViewBag.Result1;
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+

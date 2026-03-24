@@ -1,0 +1,56 @@
+﻿
+@{
+    ViewBag.Title = "ManageReportLostItem";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+
+@using Lost_Find.Models
+@Model List<ReportLostItem>
+
+    <h2 class="bg-warning text-light">Manage Report Lost data </h2>
+
+
+
+    <table class="table table-bordered table-hover table-warning">
+        <thead>
+            <tr>
+                <th>Sno</th>
+                <th>ItemName</th>
+                <th>Location</th>
+                <th>Name</th>
+                <th>MobileNo</th>
+                <th>IsFound</th>
+                <th>Status</th>
+                <th>ReportDate</th>
+            </tr>
+        </thead>
+
+
+
+        @{
+
+            int sno = 1;
+            foreach (ReportLostItem em in Model)
+            {
+                <tr>
+                    <td>@sno</td>
+                    <td>@em.ItemName</td>
+                    @*<td>@em.Description</td>*@
+                    <td>@em.Location</td>
+                    <td>@em.Name</td>
+                    <td>@em.MobileNo</td>
+                    <td>@em.IsFound</td>
+                    <td>@em.Status</td>
+                    <td>@em.ReportDate</td>
+                    <td>
+                        <a href="/Admin/UpdateReportLostItem?id=@em.ItemId">Update</a>
+                        @*<a href="/Admin/DeleteEnquiry?id=@em.EnqId">Delete</a>*@
+                    </td>
+                </tr>
+
+
+
+            }
+        }
+    </table>
+
